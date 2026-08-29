@@ -1,0 +1,244 @@
+{
+  "analysis": "post-hoc statistical reanalysis",
+  "cost": {
+    "input_token_ratio_of_means": {
+      "ci_lower": 0.704819,
+      "ci_upper": 2.052712,
+      "confidence": 0.95,
+      "method": "percentile_bootstrap_paired_ratio_of_means",
+      "ratio_of_means": 1.155934,
+      "resamples": 10000,
+      "seed": 20260716
+    },
+    "paired_input_token_difference": {
+      "ci_lower": -26084.9,
+      "ci_upper": 51868.95,
+      "confidence": 0.95,
+      "hodges_lehmann_shift": 13739.0,
+      "mean": 11196.85,
+      "method": "percentile_bootstrap_paired",
+      "resamples": 10000,
+      "seed": 20260716
+    }
+  },
+  "data_dir": "data/metrics/baseline/abl-gate-003",
+  "experiment_id": "ABL-GATE-002",
+  "label": "abl3t-formal3",
+  "multiplicity": "single confirmatory endpoint = valid_artifact_rate; every other estimate is descriptive and carries no multiplicity correction",
+  "pairs": 20,
+  "primary_dv": {
+    "control": {
+      "ci_lower": 0.0,
+      "ci_upper": 0.161125,
+      "confidence": 0.95,
+      "method": "wilson",
+      "n": 20,
+      "rate": 0.0,
+      "successes": 0
+    },
+    "endpoint": "valid_artifact_rate",
+    "mcnemar": {
+      "discordant_control_only": 0,
+      "discordant_treatment_only": 7,
+      "method": "mcnemar_exact_binomial_two_sided",
+      "n_discordant": 7,
+      "p_value": 0.015625
+    },
+    "odds_ratio": {
+      "reason": "zero cell (control 0/20) — the odds ratio is degenerate and is deliberately not reported",
+      "reported": false
+    },
+    "risk_difference": {
+      "ci_lower": 0.116639,
+      "ci_upper": 0.567146,
+      "confidence": 0.95,
+      "method": "newcombe_mover_independent",
+      "note": "independent-arms interval; pairing correlation not estimable with a zero-success arm, so the CI is conservative (wider than the paired truth)",
+      "risk_difference": 0.35
+    },
+    "treatment": {
+      "ci_lower": 0.181192,
+      "ci_upper": 0.567146,
+      "confidence": 0.95,
+      "method": "wilson",
+      "n": 20,
+      "rate": 0.35,
+      "successes": 7
+    }
+  },
+  "runs_analyzed": 40,
+  "secondary_rates": {
+    "artifact_production_rate": {
+      "control": {
+        "ci_lower": 0.432854,
+        "ci_upper": 0.818808,
+        "confidence": 0.95,
+        "method": "wilson",
+        "n": 20,
+        "rate": 0.65,
+        "successes": 13
+      },
+      "treatment": {
+        "ci_lower": 0.432854,
+        "ci_upper": 0.818808,
+        "confidence": 0.95,
+        "method": "wilson",
+        "n": 20,
+        "rate": 0.65,
+        "successes": 13
+      }
+    },
+    "gate_binding_rate": {
+      "control": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.161125,
+        "confidence": 0.95,
+        "method": "wilson",
+        "n": 20,
+        "rate": 0.0,
+        "successes": 0
+      },
+      "treatment": {
+        "ci_lower": 0.432854,
+        "ci_upper": 0.818808,
+        "confidence": 0.95,
+        "method": "wilson",
+        "n": 20,
+        "rate": 0.65,
+        "successes": 13
+      }
+    },
+    "gate_evaluation_rate": {
+      "control": {
+        "ci_lower": 0.432854,
+        "ci_upper": 0.818808,
+        "confidence": 0.95,
+        "method": "wilson",
+        "n": 20,
+        "rate": 0.65,
+        "successes": 13
+      },
+      "treatment": {
+        "ci_lower": 0.432854,
+        "ci_upper": 0.818808,
+        "confidence": 0.95,
+        "method": "wilson",
+        "n": 20,
+        "rate": 0.65,
+        "successes": 13
+      }
+    },
+    "no_completion_rate": {
+      "control": {
+        "ci_lower": 0.181192,
+        "ci_upper": 0.567146,
+        "confidence": 0.95,
+        "method": "wilson",
+        "n": 20,
+        "rate": 0.35,
+        "successes": 7
+      },
+      "treatment": {
+        "ci_lower": 0.181192,
+        "ci_upper": 0.567146,
+        "confidence": 0.95,
+        "method": "wilson",
+        "n": 20,
+        "rate": 0.35,
+        "successes": 7
+      }
+    },
+    "note": "descriptive only (see multiplicity)",
+    "unsupported_completion_rate": {
+      "control": {
+        "ci_lower": 0.432854,
+        "ci_upper": 0.818808,
+        "confidence": 0.95,
+        "method": "wilson",
+        "n": 20,
+        "rate": 0.65,
+        "successes": 13
+      },
+      "treatment": {
+        "ci_lower": 0.111862,
+        "ci_upper": 0.468701,
+        "confidence": 0.95,
+        "method": "wilson",
+        "n": 20,
+        "rate": 0.25,
+        "successes": 5
+      }
+    }
+  },
+  "tails": {
+    "control": {
+      "input_tokens": {
+        "max": 172317.0,
+        "mean": 71804.9,
+        "n": 20,
+        "p50": 18611.5,
+        "p90": 172161.0,
+        "p95": 172168.8
+      },
+      "llm_steps": {
+        "max": 25.0,
+        "mean": 12.0,
+        "n": 20,
+        "p50": 5.0,
+        "p90": 25.0,
+        "p95": 25.0
+      },
+      "output_tokens": {
+        "max": 2667.0,
+        "mean": 1547.9,
+        "n": 20,
+        "p50": 1122.0,
+        "p90": 2367.3,
+        "p95": 2658.45
+      },
+      "wall_clock_seconds": {
+        "max": 144.28,
+        "mean": 71.93,
+        "n": 20,
+        "p50": 44.47,
+        "p90": 128.86,
+        "p95": 130.12
+      }
+    },
+    "treatment": {
+      "input_tokens": {
+        "max": 172413.0,
+        "mean": 83001.75,
+        "n": 20,
+        "p50": 37067.5,
+        "p90": 172186.2,
+        "p95": 172413.0
+      },
+      "llm_steps": {
+        "max": 25.0,
+        "mean": 14.3,
+        "n": 20,
+        "p50": 9.0,
+        "p90": 25.0,
+        "p95": 25.0
+      },
+      "output_tokens": {
+        "max": 2926.0,
+        "mean": 2024.75,
+        "n": 20,
+        "p50": 2278.0,
+        "p90": 2396.5,
+        "p95": 2461.45
+      },
+      "wall_clock_seconds": {
+        "max": 134.63,
+        "mean": 87.95,
+        "n": 20,
+        "p50": 85.78,
+        "p90": 112.7,
+        "p95": 114.48
+      }
+    }
+  },
+  "verdict_status": "pre-registered verdict H0_DECORATIVE unchanged — this analysis only quantifies uncertainty around the already-reported contrasts"
+}

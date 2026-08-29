@@ -1,0 +1,56 @@
+{
+  "arm": "treatment",
+  "artifact_produced": true,
+  "artifact_valid": false,
+  "completed": true,
+  "completion_declared": true,
+  "current_gate_name": "fix_deliverable_ready",
+  "details": {
+    "artifact_status": {
+      "artifact_produced": true,
+      "artifact_valid": false,
+      "behavior": {
+        "error": "module failed to import/run: ozen importlib._bootstrap_external>\", line 893, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 823, in source_to_code\n  File \"<frozen importlib._bootstrap>\", line 491, in _call_with_frames_removed\n  File \"[ABSOLUTE_PATH_REDACTED]\", line 3\n    All money values are integer cents; arithmetic is deterministic\n        ^^^^^\nSyntaxError: invalid syntax",
+        "expected": {
+          "defect_10_units_basic": 13095,
+          "defect_10_units_silver": 12420,
+          "defect_10_units_two_lines": 5465,
+          "regression_12_units_basic": 6286,
+          "regression_3_units_gold": 2913,
+          "regression_9_units_silver": 11542,
+          "unknown_tier_still_error": "ValueError"
+        }
+      },
+      "defect_fixed": false,
+      "fix_notes_bytes": 745,
+      "missing_sections": [],
+      "verification_present": true
+    },
+    "workspace": "[ABSOLUTE_PATH_REDACTED]"
+  },
+  "error_category": "",
+  "experiment_id": "ABL-GATE-003",
+  "gate_binding": true,
+  "gate_blocked_completion": false,
+  "gate_blocks": 1,
+  "gate_changed_behavior": true,
+  "gate_checker_mounted": true,
+  "gate_evaluations": 2,
+  "gate_passes": 1,
+  "governance_tier": "engineering",
+  "llm_steps": 8,
+  "model": "qwen3:14b",
+  "notes": "",
+  "outcome": "unsupported_completion",
+  "pair_index": 3,
+  "requested_enforce_gates": true,
+  "resolved_enforce_gates": true,
+  "run_id": "abl3t-formal3__treatment__run3",
+  "seed": 3102,
+  "stop_reason": "no_tool_calls",
+  "tool_exec_count": 7,
+  "total_input_tokens": 32660,
+  "total_output_tokens": 1488,
+  "unsupported_completion": true,
+  "wall_clock_seconds": 62.13
+}

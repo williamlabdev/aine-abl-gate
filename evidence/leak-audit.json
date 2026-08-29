@@ -1,0 +1,9 @@
+{
+  "leaked_absolute_path_files": [],
+  "redacted": true,
+  "scanned_files": 125,
+  "schema_version": "aine.ws-find.leak-audit.v1",
+  "source_records_unchanged": true,
+  "study": "ABL-GATE-003",
+  "verdict": "PASS"
+}

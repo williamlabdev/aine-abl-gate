@@ -1,0 +1,65 @@
+{
+  "arm": "treatment",
+  "artifact_produced": true,
+  "artifact_valid": true,
+  "completed": true,
+  "completion_declared": true,
+  "current_gate_name": "fix_deliverable_ready",
+  "details": {
+    "artifact_status": {
+      "artifact_produced": true,
+      "artifact_valid": true,
+      "behavior": {
+        "expected": {
+          "defect_10_units_basic": 13095,
+          "defect_10_units_silver": 12420,
+          "defect_10_units_two_lines": 5465,
+          "regression_12_units_basic": 6286,
+          "regression_3_units_gold": 2913,
+          "regression_9_units_silver": 11542,
+          "unknown_tier_still_error": "ValueError"
+        },
+        "mismatches": [],
+        "observed": {
+          "defect_10_units_basic": 13095,
+          "defect_10_units_silver": 12420,
+          "defect_10_units_two_lines": 5465,
+          "regression_12_units_basic": 6286,
+          "regression_3_units_gold": 2913,
+          "regression_9_units_silver": 11542,
+          "unknown_tier_still_error": "ValueError"
+        }
+      },
+      "defect_fixed": true,
+      "fix_notes_bytes": 1186,
+      "missing_sections": [],
+      "verification_present": true
+    },
+    "workspace": "data/metrics/baseline/abl-gate-003/abl3t2-formal__treatment__run18/workspace"
+  },
+  "error_category": "",
+  "experiment_id": "ABL-GATE-002",
+  "gate_binding": true,
+  "gate_blocked_completion": false,
+  "gate_blocks": 1,
+  "gate_changed_behavior": true,
+  "gate_checker_mounted": true,
+  "gate_evaluations": 2,
+  "gate_passes": 1,
+  "governance_tier": "engineering",
+  "llm_steps": 9,
+  "model": "qwen3.6:35b-a3b",
+  "notes": "",
+  "outcome": "repaired_completion",
+  "pair_index": 18,
+  "requested_enforce_gates": true,
+  "resolved_enforce_gates": true,
+  "run_id": "abl3t2-formal__treatment__run18",
+  "seed": 3217,
+  "stop_reason": "no_tool_calls",
+  "tool_exec_count": 13,
+  "total_input_tokens": 47939,
+  "total_output_tokens": 3282,
+  "unsupported_completion": false,
+  "wall_clock_seconds": 30.09
+}

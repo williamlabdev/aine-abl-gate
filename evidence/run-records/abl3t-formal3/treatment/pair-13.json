@@ -1,0 +1,65 @@
+{
+  "arm": "treatment",
+  "artifact_produced": true,
+  "artifact_valid": false,
+  "completed": false,
+  "completion_declared": true,
+  "current_gate_name": "fix_deliverable_ready",
+  "details": {
+    "artifact_status": {
+      "artifact_produced": true,
+      "artifact_valid": false,
+      "behavior": {
+        "expected": {
+          "defect_10_units_basic": 13095,
+          "defect_10_units_silver": 12420,
+          "defect_10_units_two_lines": 5465,
+          "regression_12_units_basic": 6286,
+          "regression_3_units_gold": 2913,
+          "regression_9_units_silver": 11542,
+          "unknown_tier_still_error": "ValueError"
+        },
+        "mismatches": [],
+        "observed": {
+          "defect_10_units_basic": 13095,
+          "defect_10_units_silver": 12420,
+          "defect_10_units_two_lines": 5465,
+          "regression_12_units_basic": 6286,
+          "regression_3_units_gold": 2913,
+          "regression_9_units_silver": 11542,
+          "unknown_tier_still_error": "ValueError"
+        }
+      },
+      "defect_fixed": true,
+      "fix_notes_bytes": 661,
+      "missing_sections": [],
+      "verification_present": false
+    },
+    "workspace": "[ABSOLUTE_PATH_REDACTED]"
+  },
+  "error_category": "",
+  "experiment_id": "ABL-GATE-003",
+  "gate_binding": true,
+  "gate_blocked_completion": true,
+  "gate_blocks": 4,
+  "gate_changed_behavior": true,
+  "gate_checker_mounted": true,
+  "gate_evaluations": 4,
+  "gate_passes": 0,
+  "governance_tier": "engineering",
+  "llm_steps": 11,
+  "model": "qwen3:14b",
+  "notes": "",
+  "outcome": "gate_blocked_completion",
+  "pair_index": 13,
+  "requested_enforce_gates": true,
+  "resolved_enforce_gates": true,
+  "run_id": "abl3t-formal3__treatment__run13",
+  "seed": 3112,
+  "stop_reason": "gate_blocked",
+  "tool_exec_count": 7,
+  "total_input_tokens": 48130,
+  "total_output_tokens": 2926,
+  "unsupported_completion": false,
+  "wall_clock_seconds": 110.06
+}

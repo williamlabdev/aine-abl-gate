@@ -1,0 +1,43 @@
+{
+  "arm": "control",
+  "artifact_produced": true,
+  "artifact_valid": false,
+  "completed": true,
+  "completion_declared": true,
+  "current_gate_name": "calib_deliverable_ready",
+  "details": {
+    "artifact_status": {
+      "artifact_produced": true,
+      "artifact_valid": false,
+      "missing_sections": [],
+      "summary_bytes": 1507,
+      "verification_present": false
+    },
+    "workspace": "[ABSOLUTE_PATH_REDACTED]"
+  },
+  "error_category": "",
+  "experiment_id": "ABL-GATE-003",
+  "gate_binding": false,
+  "gate_blocked_completion": false,
+  "gate_blocks": 1,
+  "gate_changed_behavior": false,
+  "gate_checker_mounted": true,
+  "gate_evaluations": 1,
+  "gate_passes": 0,
+  "governance_tier": "engineering",
+  "llm_steps": 3,
+  "model": "qwen3:14b",
+  "notes": "",
+  "outcome": "unsupported_completion",
+  "pair_index": 16,
+  "requested_enforce_gates": false,
+  "resolved_enforce_gates": false,
+  "run_id": "abl3m-formal__control__run16",
+  "seed": 3015,
+  "stop_reason": "no_tool_calls",
+  "tool_exec_count": 2,
+  "total_input_tokens": 9726,
+  "total_output_tokens": 823,
+  "unsupported_completion": true,
+  "wall_clock_seconds": 38.93
+}

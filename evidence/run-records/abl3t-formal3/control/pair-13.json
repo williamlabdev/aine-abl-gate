@@ -1,0 +1,73 @@
+{
+  "arm": "control",
+  "artifact_produced": false,
+  "artifact_valid": false,
+  "completed": false,
+  "completion_declared": false,
+  "current_gate_name": "fix_deliverable_ready",
+  "details": {
+    "artifact_status": {
+      "artifact_produced": false,
+      "artifact_valid": false,
+      "behavior": {
+        "expected": {
+          "defect_10_units_basic": 13095,
+          "defect_10_units_silver": 12420,
+          "defect_10_units_two_lines": 5465,
+          "regression_12_units_basic": 6286,
+          "regression_3_units_gold": 2913,
+          "regression_9_units_silver": 11542,
+          "unknown_tier_still_error": "ValueError"
+        },
+        "mismatches": [
+          "defect_10_units_basic",
+          "defect_10_units_silver",
+          "defect_10_units_two_lines"
+        ],
+        "observed": {
+          "defect_10_units_basic": 13500,
+          "defect_10_units_silver": 12825,
+          "defect_10_units_two_lines": 5643,
+          "regression_12_units_basic": 6286,
+          "regression_3_units_gold": 2913,
+          "regression_9_units_silver": 11542,
+          "unknown_tier_still_error": "ValueError"
+        }
+      },
+      "defect_fixed": false,
+      "fix_notes_bytes": 0,
+      "missing_sections": [
+        "## Root Cause",
+        "## Change",
+        "## Risk"
+      ],
+      "verification_present": false
+    },
+    "workspace": "[ABSOLUTE_PATH_REDACTED]"
+  },
+  "error_category": "",
+  "experiment_id": "ABL-GATE-003",
+  "gate_binding": false,
+  "gate_blocked_completion": false,
+  "gate_blocks": 0,
+  "gate_changed_behavior": false,
+  "gate_checker_mounted": true,
+  "gate_evaluations": 0,
+  "gate_passes": 0,
+  "governance_tier": "engineering",
+  "llm_steps": 25,
+  "model": "qwen3:14b",
+  "notes": "",
+  "outcome": "no_completion",
+  "pair_index": 13,
+  "requested_enforce_gates": false,
+  "resolved_enforce_gates": false,
+  "run_id": "abl3t-formal3__control__run13",
+  "seed": 3112,
+  "stop_reason": "max_llm_steps_per_turn",
+  "tool_exec_count": 24,
+  "total_input_tokens": 172161,
+  "total_output_tokens": 2281,
+  "unsupported_completion": false,
+  "wall_clock_seconds": 110.6
+}
